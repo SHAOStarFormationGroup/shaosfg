@@ -8,3 +8,10 @@ jQuery(document).ready(function ($) {
     $("html,body").animate({ scrollTop: $(this.hash).offset().top }, 800);
   });
 });
+
+// Reveal obfuscated e-mail addresses only when a visitor clicks
+jQuery(document).on('click', '.js-contact', function (event) {
+  event.preventDefault();
+  var addr = atob(this.getAttribute('data-k')).split('').reverse().join('');
+  jQuery(this).replaceWith(jQuery('<a>').attr('href', 'mail' + 'to:' + addr).addClass('contact-shown').text(addr));
+});

@@ -13,29 +13,28 @@
   </script>
 
   <meta charset="UTF-8" />
-  <title>Home - Star Formation and Interstellar Medium Group</title>
+  <title>Home - Radio Astrophysics Group</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
 
   <!-- import fonts -->
-  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap"
-    rel="stylesheet">
+  <link rel="stylesheet" href="css/icons.css">
 
   <!-- css files-->
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <!-- <link rel="stylesheet" href="/css/component.css"> -->
   <link href="css/global.css" rel="stylesheet" media="screen">
 
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="img/group_icon.png" />
 </head>
 
 <body data-spy="scroll" data-target="#navcol-1" data-offset="5">
   <div id="banner">
-    <img src="img/banner.png" class="d-block w-100" atl="Star Formation and Interstellar Medium Group, Shanghai Astronomical Observatory, CAS"> 
+    <img class="banner-logo" src="img/group_logo.png" alt="Radio Astrophysics Group logo" width="280" height="280">
+    <div class="banner-text">
+    <h1>Radio Astrophysics Group</h1>
+    <p class="banner-sub">Shanghai Astronomical Observatory, CAS <img src="img/shao_logo.png" alt="" width="64" height="64"></p>
+    </div>
+    <p class="banner-credit">Credits: NASA, ESA, CSA, STScI</p> 
   </div>
 
   <!-- Navigation bar -->
@@ -49,7 +48,6 @@
           <li class="nav-item" role="presentation"><a class="nav-link" href="#publications">Publications</a></li>
           <li class="nav-item" role="presentation"><a class="nav-link" href="#research">Research</a></li>
           <li class="nav-item" role="presentation"><a class="nav-link" href="#jobs">Opportunities</a></li>
-          <li class="nav-item" role="presentation"><a class="nav-link" href="#activities">Activities</a></li> 
         </ul>
       </div>
     </div>
@@ -64,29 +62,38 @@
     </div>
   </div>
 
-  <section class="container my-3">
-    <p>
-      <p style="font-weight: bold;"> Welcome to the Star Formation and Interstellar Medium Astrophysics Group</p>
-      We are a independent research team of researchers within the Astrophysics Division of the Shanghai Astronomical Observatory, led by Prof. Zhiqiang Shen. Our primary focus is on investigating various aspects of star formation and the interstellar medium (ISM) within galaxies.
-      <p style="font-weight: bold;"> Our Research Focus:</p>
-      <li>Stellar Birth:</li> Our group focus on star formation, from low-mass to high-mass stars within our galaxy and ISM.   
-      <li>Observational Expertise: </li>  We employ advanced radio and sub-millimeter observation techniques and telescopes such as ALMA, SMA, JVLA, GBT, JCMT, and IRAM to support our exploration of the Galaxy.                    
-      <li>Numerical Simulation: </li> Complementing our observations, we conduct simulations using cutting-edge radiation-magnetohydrodynamic (MHD) 3-D code. Our simulations operate within the block-structured Adaptive Mesh Refinement (AMR) framework of CHOMBO for parallel computation.
-    </ul>
-    <p>
-      One important topic that we are currently working on is to study the ...
-    </p>
+  <section class="container my-3 about-text">
+    <p class="intro">Welcome to the Radio Astrophysics Group.</p>
+    <p>We are an independent research team within the Astrophysics Division of the Shanghai Astronomical Observatory, led by Prof. Zhiqiang Shen. Our primary focus is on investigating various aspects of star formation and the interstellar medium (ISM) within galaxies.</p>
+    <h2 class="h4">Our research focus</h2>
+    <div class="focus-grid">
+      <div>
+        <h3 class="h5">Stellar birth</h3>
+        <p>Our group focuses on star formation, from low-mass to high-mass stars, within our Galaxy and the ISM.</p>
+      </div>
+      <div>
+        <h3 class="h5">Observational expertise</h3>
+        <p>We employ advanced radio and sub-millimeter observation techniques and telescopes such as ALMA, SMA, JVLA, GBT, JCMT, and IRAM to support our exploration of the Galaxy.</p>
+      </div>
+      <div>
+        <h3 class="h5">Numerical simulation</h3>
+        <p>Complementing our observations, we conduct simulations using cutting-edge radiation-magnetohydrodynamic (MHD) 3-D code. Our simulations operate within the block-structured Adaptive Mesh Refinement (AMR) framework of CHOMBO for parallel computation.</p>
+      </div>
+    </div>
+    <!-- 待补充：One important topic that we are currently working on is to study the ... -->
   </section>
 
   <!-- Members -->
   <div id="member" class="py-4"></div>
   <div class="section-transparent">
-    <div class="section-bg" style="background-image: url('img/nebula.jpg"></div>   #rotating background image
+    <div class="section-bg" style="background-image: url(img/nebula.jpg)"></div>
     <div class="container py-4">
       <h1 class="section-text display-4">Members</h1>
     </div>
   </div>
 
+  <!-- 邮箱防爬虫：data-k = 邮箱倒序后再做 base64，点击后由 js/script.js 还原。
+       生成方法（浏览器控制台）：btoa([..."name AT host"].reverse().join(""))，把 AT 换成 at 符号 -->
   <!-- Faculty -->
   <section class="container my-3">
     <div class="row">
@@ -101,10 +108,8 @@
           <h5 class="card-title">Zhiqiang  Shen<br>沈志强</h5>
           <h6 class="card-subtitle mb-2 text-muted">Group leader, Professor</h6>
           <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
             <i class='fas fa-envelope'></i>
-            &#122;&#115;&#104;&#101;&#110;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BuZWhzeg==">Show email</a>
             <a href="#" class="btn btn-outline-link text-decoration-custom">
               <i class="fas fa-user-circle"></i>
             Personal Homepage
@@ -123,10 +128,8 @@
             <h5 class="card-title">Tie Liu<br>刘铁</h5>
             <h6 class="card-subtitle mb-2 text-muted">Group leader, Professor</h6>
             <p class="card-text">
-              <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-                http://wbwip.com/wbw/emailencoder.html -->
               <i class='fas fa-envelope'></i>
-              &#108;&#105;&#117;&#116;&#105;&#101;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
+              <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BlaXR1aWw=">Show email</a>
               <a href="#" class="btn btn-outline-link text-decoration-custom">
                 <i class="fas fa-user-circle"></i>
               Personal Homepage
@@ -144,10 +147,8 @@
             <h5 class="card-title">Xing Lu <br>吕行</h5>
             <h6 class="card-subtitle mb-2 text-muted">Associate Professor</h6>
             <p class="card-text">
-              <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-                http://wbwip.com/wbw/emailencoder.html -->
               <i class='fas fa-envelope'></i>
-              &#120;&#105;&#110;&#103;&#108;&#117;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
+              <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B1bGduaXg=">Show email</a>
               <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
                 <i class="fas fa-user-circle"></i>
                 Personal Homepage
@@ -155,7 +156,7 @@
             </p>
               <hr>
             <p class="card-text">
-              Central Molecualr Zone (CMZ)
+              Central Molecular Zone (CMZ)
             </p>
           </div>
         </div>
@@ -165,10 +166,8 @@
           <h5 class="card-title">Pakshing Li <br>李北成</h5>
           <h6 class="card-subtitle mb-2 text-muted">Professor</h6>
           <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
             <i class='fas fa-envelope'></i>
-            &#112;&#097;&#107;&#115;&#104;&#105;&#110;&#103;&#076;&#105;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BpTGduaWhza2Fw">Show email</a>
             <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
               <i class="fas fa-user-circle"></i>
               Personal Homepage
@@ -180,235 +179,563 @@
           </p>
         </div>
       </div>
-
-    <!-- Postdocs and Graduated Students -->
-    <div class="row">
-      <div class="col">
-        <h2 class="text-center mt-5 py-4">Postdocs & Students</h2>
-      </div>
     </div>
-    <div class="card-group">
-      <div class="card text-center mx-auto">
-        <img class="card-img-top" src="img/people/Gu.jpg" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">  
+    </div>
+  </section>
+
+  <!-- Postdocs -->
+  <section class="container my-3" id="postdocs">
+    <h2 class="text-center mt-4 py-4">Postdocs</h2>
+    <div class="member-grid">
+      <!-- Qilao Gu 顾琦烙 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/Gu.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Qilao Gu">
         <div class="card-body">
           <h5 class="card-title">Qilao Gu<br>顾琦烙</h5>
           <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
           <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
-            <i class='fas fa-envelope'></i>
-            &#113;&#108;&#103;&#117;&#045;&#097;&#116;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B1Z2xx">Show email</a><br>
             <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
               <i class="fas fa-user-circle"></i>
               Personal Homepage
             </a>
           </p>
-            <hr>
+          <hr>
           <p class="card-text">
             Magnetic Field
           </p>
         </div>
       </div>
-      <div class="card text-center mx-auto">
-        <img class="card-img-top" src="img/people/Xu.png" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap"> 
+      <!-- Xunchuan Liu 刘训川 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/Xun.png" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Xunchuan Liu">
         <div class="card-body">
           <h5 class="card-title">Xunchuan Liu<br>刘训川</h5>
           <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
           <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
-            <i class='fas fa-envelope'></i>
-            &#108;&#105;&#117;&#120;&#117;&#110;&#099;&#104;&#117;&#097;&#110;&#045;&#097;&#116;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-              <i class="fas fa-user-circle"></i>
-              Personal Homepage
-            </a>
-          </p>
-            <hr>
-          <p class="card-text">
-            Astrochemistry
-          </p>
-        </div>
-      </div>
-      <div class="card text-center mx-auto">
-        <img class="card-img-top" src="img/people/Na.pg" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
-        <div class="card-body">
-          <h5 class="card-title">Namitha Issac<br></h5>
-          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
-          <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
-            <i class='fas fa-envelope'></i>
-            &#110;&#097;&#109;&#105;&#116;&#104;&#097;&#105;&#115;&#115;&#097;&#099;&#045;&#097;&#116;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-            <a href="https://xshaokun.com" class="btn btn-outline-link text-decoration-custom">
-              <i class="fas fa-user-circle"></i>
-              Personal Homepage
-            </a>
-          </p>
-            <hr>
-          <p class="card-text">
-            Interstellar Medium 
-          </p>
-        </div>
-      </div> 
-      <div class="card text-center mx-auto">
-        <img class="card-img-top" src="img/people/.png" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
-        <div class="card-body">
-          <h5 class="card-title">Yihuan Di <br>狄逸焕</h5>
-          <h6 class="card-subtitle mb-2 text-muted">Postdoctral Fellow</h6>
-          <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
-              &#121;&#104;&#100;&#105;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-            <i class='fas fa-envelope'></i>
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BuYXVoY251eHVpbA==">Show email</a><br>
             <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
               <i class="fas fa-user-circle"></i>
               Personal Homepage
             </a>
           </p>
-            <hr>
+          <hr>
+          <p class="card-text">
+            Astrochemistry
+          </p>
+        </div>
+      </div>
+      <!-- Yihuan Di 狄逸焕 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/einstein.jpeg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Yihuan Di">
+        <div class="card-body">
+          <h5 class="card-title">Yihuan Di<br>狄逸焕</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BpZGh5">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
           <p class="card-text">
             Computational Astrophysics
           </p>
         </div>
       </div>
-      <div class="card text-center mx-auto">
-        <img class="card-img-top" src="img/people/sn.png" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
+      <!-- Wenyu Jiao 焦文裕 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/wenyu_jiao.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Wenyu Jiao">
         <div class="card-body">
-          <h5 class="card-title">Suinan Zhang <br>张遂楠</h5>
+          <h5 class="card-title">Wenyu Jiao<br>焦文裕</h5>
           <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
           <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
-              &#115;&#117;&#105;&#110;&#097;&#110;&#046;&#122;&#104;&#097;&#110;&#103;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-            <i class='fas fa-envelope'></i>
-             ##
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQG9haWpvcnRzYQ==">Show email</a><br>
             <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
               <i class="fas fa-user-circle"></i>
               Personal Homepage
             </a>
           </p>
-            <hr>
+        </div>
+      </div>
+      <!-- Yuhua Liu 柳玉华 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/yuhua_liu.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Yuhua Liu">
+        <div class="card-body">
+          <h5 class="card-title">Yuhua Liu<br>柳玉华</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BhdWh1eXVpbA==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Jiancheng Feng 冯键铖 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/jiancheng_feng.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Jiancheng Feng">
+        <div class="card-body">
+          <h5 class="card-title">Jiancheng Feng<br>冯键铖</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQDBjMGduZWYuY2o=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Xu Zhang 张绪 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/xu_zhang.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Xu Zhang">
+        <div class="card-body">
+          <h5 class="card-title">Xu Zhang<br>张绪</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B1eGduYWh6">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Xiaofeng Mai 麦晓枫 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/mai.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Xiaofeng Mai">
+        <div class="card-body">
+          <h5 class="card-title">Xiaofeng Mai<br>麦晓枫</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BmeGlhbQ==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
+          <p class="card-text">
+            Massive star Formation
+          </p>
+        </div>
+      </div>
+      <!-- Dongting Yang 杨东庭 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/dongting_yang.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Dongting Yang">
+        <div class="card-body">
+          <h5 class="card-title">Dongting Yang<br>杨东庭</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0Bnbml0Z25vZA==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Jixuan Zhou 周吉璇 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/jixuan_zhou.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Jixuan Zhou">
+        <div class="card-body">
+          <h5 class="card-title">Jixuan Zhou<br>周吉璇</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BuYXV4aWp1b2h6">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Alex López-Vázquez  -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/alex_lopez_vazquez.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Alex López-Vázquez">
+        <div class="card-body">
+          <h5 class="card-title">Alex López-Vázquez<br>&nbsp;</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B2emVwb2xq">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Yankun Zhang 张燕坤 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/einstein.jpeg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Yankun Zhang">
+        <div class="card-body">
+          <h5 class="card-title">Yankun Zhang<br>张燕坤</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Postdoctoral Fellow</h6>
+          <p class="card-text">
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Graduate Students -->
+  <section class="container my-3" id="students">
+    <h2 class="text-center mt-4 py-4">Graduate Students</h2>
+    <div class="member-grid">
+      <!-- Yuhan Yang 杨雨涵 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/yuhan_yang.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Yuhan Yang">
+        <div class="card-body">
+          <h5 class="card-title">Yuhan Yang<br>杨雨涵</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BuYWh1eWduYXk=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
+          <p class="card-text">
+            TBD
+          </p>
+        </div>
+      </div>
+      <!-- Jia Zeng 曾佳 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/jia_zeng.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Jia Zeng">
+        <div class="card-body">
+          <h5 class="card-title">Jia Zeng<br>曾佳</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BhaWpnbmV6">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Yunfan Jiao 焦云帆 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/yunfan_jiao.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Yunfan Jiao">
+        <div class="card-body">
+          <h5 class="card-title">Yunfan Jiao<br>焦云帆</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQG9ydHNhLm5hZm51eQ==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Jixiang Weng 翁吉祥 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/jixiang_weng.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Jixiang Weng">
+        <div class="card-body">
+          <h5 class="card-title">Jixiang Weng<br>翁吉祥</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BnbmFpeGlqZ25ldw==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Jiahang Zou 邹家航 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/jiahang_zou.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Jiahang Zou">
+        <div class="card-body">
+          <h5 class="card-title">Jiahang Zou<br>邹家航</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLjM2MUAwMDAxaGpveg==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Zhandos Assembay  -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/zhandos_assembay.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Zhandos Assembay">
+        <div class="card-body">
+          <h5 class="card-title">Zhandos Assembay<br>&nbsp;</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0Bzb2RuYWh6">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Ruofei Zhang 张若飞 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/ruofei_zhang.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Ruofei Zhang">
+        <div class="card-body">
+          <h5 class="card-title">Ruofei Zhang<br>张若飞</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Euc2FjdS5zbGlhbUA0MmllZm91cmduYWh6">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Dezhao Meng 孟德朝 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/dezhao_meng.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Dezhao Meng">
+        <div class="card-body">
+          <h5 class="card-title">Dezhao Meng<br>孟德朝</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQDc1NG9haHplZGduZW0=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Feichi Li 李非池 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/feichi_li.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Feichi Li">
+        <div class="card-body">
+          <h5 class="card-title">Feichi Li<br>李非池</h5>
+          <h6 class="card-subtitle mb-2 text-muted">M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BpaGNpZWZpbA==">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Xiaoxuan Liu 刘晓轩 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/xiaoxuan_liu.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Xiaoxuan Liu">
+        <div class="card-body">
+          <h5 class="card-title">Xiaoxuan Liu<br>刘晓轩</h5>
+          <h6 class="card-subtitle mb-2 text-muted">M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQHVpbDIyMDIz">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Bosendi 博森堤 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/bosendi.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Bosendi">
+        <div class="card-body">
+          <h5 class="card-title">Bosendi<br>博森堤</h5>
+          <h6 class="card-subtitle mb-2 text-muted">M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Euc2FjdS5zbGlhbUA2MmlkbmVzb2I=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Chenxi Kong 孔晨曦 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/chenxi_kong.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Chenxi Kong">
+        <div class="card-body">
+          <h5 class="card-title">Chenxi Kong<br>孔晨曦</h5>
+          <h6 class="card-subtitle mb-2 text-muted">M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQDIwMDJpeG5laGNnbm9r">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+      <!-- Guangran Wang 王广冉 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/guangran_wang.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Guangran Wang">
+        <div class="card-body">
+          <h5 class="card-title">Guangran Wang<br>王广冉</h5>
+          <h6 class="card-subtitle mb-2 text-muted">M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQDEwMjFnbmF3cmc=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Former Members -->
+  <section class="container my-3" id="former-members">
+    <h2 class="text-center mt-4 py-4">Former Members</h2>
+    <div class="member-grid">
+      <!-- Namitha Issac  -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/Na.png" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Namitha Issac">
+        <div class="card-body">
+          <h5 class="card-title">Namitha Issac<br>&nbsp;</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Former Postdoc</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BjYXNzaWFodGltYW4=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
+          <p class="card-text">
+            Interstellar Medium
+          </p>
+        </div>
+      </div>
+      <!-- Suinan Zhang 张遂楠 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/sn.png" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Suinan Zhang">
+        <div class="card-body">
+          <h5 class="card-title">Suinan Zhang<br>张遂楠</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Former Postdoc</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BnbmFoei5uYW5pdXM=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
           <p class="card-text">
             Massive protoclusters
           </p>
         </div>
       </div>
-        <!-- <div class="row">
-          <div class="col">
-          </div>
-        </div> -->
-          <div class ='card-group'>
-            <div class="card text-center mx-auto">
-              <img class="card-img-top" src="img/people/Luo.jpg" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
-              <div class="card-body">
-              <h5 class="card-title">Qiuyi Luo<br>罗秋怡</h5>
-              <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
-              <p class="card-text">
-                <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-                  http://wbwip.com/wbw/emailencoder.html -->
-                <i class='fas fa-envelope'></i>
-                &#108;&#113;&#121;&#045;&#097;&#116;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-                <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
-                  <i class="fas fa-user-circle"></i>
-                  Personal Homepage
-                </a>
-              </p>
-              <hr>
-              <p class="card-text">
-                Multiple star Formation
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="card text-center mx-auto">
-          <img class="card-img-top" src="img/people/mai.jpg" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
-          <div class="card-body">
-            <h5 class="card-title">Xiaofeng Mai<br>麦晓枫</h5>
-            <h6 class="card-subtitle mb-2 text-muted">Ph.D. Student</h6>
-            <p class="card-text">
-              <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-                http://wbwip.com/wbw/emailencoder.html -->
-              <i class='fas fa-envelope'></i>
-              &#109;&#097;&#105;&#120;&#102;&#045;&#097;&#116;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-              <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
-                <i class="fas fa-user-circle"></i>
-                Personal Homepage
-              </a>
-            </p>
-            <hr>
-            <p class="card-text">
-              Massive star Formation
-            </p>
-          </div>
-        </div>
-          <div class="card text-center mx-auto">
-            <img class="card-img-top" src="img/people/Yang.jpg" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
-            <div class="card-body">
-                <h5 class="card-title">Yuhan Yang<br>杨雨涵</h5>
-              <h6 class="card-subtitle mb-2 text-muted">M.Sc. Student</h6>
-              <p class="card-text">
-              <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-                  http://wbwip.com/wbw/emailencoder.html -->
-                <i class='fas fa-envelope'></i>
-                &#032;&#121;&#097;&#110;&#103;&#121;&#117;&#104;&#097;&#110;&#045;&#097;&#116;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;&#032;
-                <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
-                  <i class="fas fa-user-circle"></i>
-                  Personal Homepage
-                </a>
-              </p>
-              <hr>
-              <p class="card-text">
-                TBD 
-              </p>
-            </div>
-          </div>
-        <div class="card text-center mx-auto">
-          <img class="card-img-top" src="img/people/ziyang.png" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
-          <div class="card-body">
-            <h5 class="card-title">Ziyang Li<br>李紫杨</h5>
-            <h6 class="card-subtitle mb-2 text-muted">M. Sc. student</h6>
-            <p class="card-text">
-              <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-                http://wbwip.com/wbw/emailencoder.html -->
-              <i class='fas fa-envelope'></i>
-              &#122;&#105;&#121;&#097;&#110;&#103;&#108;&#105;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
-              <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
-                <i class="fas fa-user-circle"></i>
-                Personal Homepage
-              </a>
-            </p>
-              <hr>
-            <p class="card-text">
-              Astrochemistry
-            </p>
-          </div>
-        </div>
-      <div class="card text-center mx-auto">
-        <img class="card-img-top" src="img/people/zy.jpeg" onerror="this.src='img/people/einstein.jpeg'" alt="Card image cap">
+      <!-- Qiuyi Luo 罗秋怡 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/Luo.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Qiuyi Luo">
         <div class="card-body">
-          <h5 class="card-title">Zhenying Zhang <br>张朕荧</h5>
-          <h6 class="card-subtitle mb-2 text-muted">M.Sc Student</h6>
+          <h5 class="card-title">Qiuyi Luo<br>罗秋怡</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Former Ph.D. Student</h6>
           <p class="card-text">
-            <!-- 注意：为了防止邮箱地址被爬虫，地址建议用通过网址进行编码：
-              http://wbwip.com/wbw/emailencoder.html -->
-            <i class='fas fa-envelope'></i>
-            &#122;&#121;&#122;&#104;&#097;&#110;&#103;&#045;&#045;&#097;&#116;&#045;&#045;&#115;&#104;&#097;&#111;&#046;&#097;&#099;&#046;&#099;&#110;
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B5cWw=">Show email</a><br>
             <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
               <i class="fas fa-user-circle"></i>
               Personal Homepage
             </a>
           </p>
-            <hr>
+          <hr>
+          <p class="card-text">
+            Multiple star Formation
+          </p>
+        </div>
+      </div>
+      <!-- Ziyang Li 李紫杨 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/ziyang.png" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Ziyang Li">
+        <div class="card-body">
+          <h5 class="card-title">Ziyang Li<br>李紫杨</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Former M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLjM2MUAwMzMwaWxnbmF5aXo=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
           <p class="card-text">
             Astrochemistry
           </p>
         </div>
       </div>
-
-            </div>
-
+      <!-- Zhenying Zhang 张朕荧 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/zy.jpeg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Zhenying Zhang">
+        <div class="card-body">
+          <h5 class="card-title">Zhenying Zhang<br>张朕荧</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Former M.Sc. Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bW9jLmxpYW1nQG9ydHNhLmduYWh6eXo=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+          <hr>
+          <p class="card-text">
+            Astrochemistry
+          </p>
         </div>
       </div>
+      <!-- Ke Huang 黄柯 -->
+      <div class="card text-center">
+        <img class="card-img-top" src="img/people/ke_huang.jpg" onerror="this.onerror=null;this.src='img/people/einstein.jpeg'" alt="Ke Huang">
+        <div class="card-body">
+          <h5 class="card-title">Ke Huang<br>黄柯</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Former Student</h6>
+          <p class="card-text">
+            <i class="fas fa-envelope"></i>
+            <a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMudWRlLnV0anNAb3J0c2EuZ25hdWguZWs=">Show email</a><br>
+            <a href="#" class="btn btn-outline-link text-decoration-custom disabled">
+              <i class="fas fa-user-circle"></i>
+              Personal Homepage
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
   </section>
 
 
@@ -421,8 +748,8 @@
   </div>
 </div>
 <section class="container my-3">
-  <div class="row">
-    <div class="col-lg-6">
+  <div class="research-row">
+    <div class="research-text">
       <h2 class="display-5 mt-3">ALMA three-millimeter observations of massive star-forming regions (ATOMS)</h2>
       <p class="lead"> 
         The ATOMS, standing for ALMA Three-millimeter Observations of Massive Star-forming regions, survey has observed 146 active star-forming regions with ALMA band 3, aiming to systematically investigate the spatial distribution of various dense gas tracers in a large sample of Galactic massive clumps, 
@@ -430,30 +757,30 @@
 
       </p>
     </div>
-    <div class="col-lg-3 px-0">
+    <div class="research-fig">
       <div class="image-container">
-        <img src="img/research/atoms1.png" style="width: 250%;" onerror="this.src='img/people/einstein.jpeg'">
+        <img src="img/research/atoms1.png" onerror="this.src='img/people/einstein.jpeg'">
       </div>
     </div>
   </div>
   
-  <div class="row mt-3">
-    <div class="col-lg-6">
+  <div class="research-row">
+    <div class="research-text">
       <h2 class="display-5 mt-3">An ALMA Campaign to Peer into the Central Molecular Zone</h2>
       <p class="lead">
         The central 500 pc of our Galaxy, known as the 'Central Molecular Zone' or CMZ, contains a huge amount of dense molecular gas. Thanks to the extreme physical conditions around the Galactic Center, star formation in the CMZ shows very different characteristics compared to that in the solar neighborhood, for example, about 10 times lower star formation efficiency, and potentially top-heavy initial mass functions. To investigate the origin of the peculiar star formation activities in the CMZ, 
         we have started an ALMA campaign to peer into molecular clouds, dense cores, and accretion disks in the CMZ. Our ongoing ALMA projects are investigating (from large to small scales): comprehensive excitation conditions in a cloud, a unique class of slim filaments, magnetic fields in dense cores, and fine structures inside a massive protostellar accretion disk, respectively.
       </p>
      </div>
-    <div class="col-lg-3 px-0">
-      <div class="image-container" style="margin-top: 200px;"> <!-- 增加 margin-top 值 -->
-        <img src="img/research/cmz1.png" style="width: 250%;" onerror="this.src='img/people/einstein.jpeg'">
+    <div class="research-fig">
+      <div class="image-container">
+        <img src="img/research/cmz1.png" onerror="this.src='img/people/einstein.jpeg'">
       </div>
     </div>
   </div>
 
-  <div class="row mt-3">
-    <div class="col-lg-6">
+  <div class="research-row">
+    <div class="research-text">
       <h2 class="display-5 mt-3">ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP)</h2>
       <p class="lead">
         The ALMASOP project, focusing on Planck Galactic Cold Clumps (PGCCs) within the Orion complex, utilized the Atacama Large Millimeter/submillimeter Array (ALMA) to conduct a comprehensive survey of 72 young dense cores. With three different configurations and high-resolution imaging at 1.3 mm, 
@@ -462,15 +789,15 @@
         contributing valuable insights into early star formation within PGCCs and the Orion complex.
       </p>
     </div>
-    <div class="col-lg-3 px-0">
-      <div class="image-container" style="margin-top: 150px;"> <!-- 增加 margin-top 值 -->
-        <img src="img/research/almasop.png" style="width: 200%;" onerror="this.src='img/people/einstein.jpeg'">
+    <div class="research-fig">
+      <div class="image-container">
+        <img src="img/research/almasop.png" onerror="this.src='img/people/einstein.jpeg'">
       </div>
     </div>
   </div>
 
-  <div class="row mt-3">
-    <div class="col-lg-6">
+  <div class="research-row">
+    <div class="research-text">
       <h2 class="display-5 mt-3">ORION2</h2>
       <p class="lead">
         The formation of stars and stellar clusters remains a grand challenge problem in astrophysics that has important implications for the evolution of the interstellar medium as well as shaping the evolution of galaxies. 
@@ -478,20 +805,11 @@
         These processes can regulate the feedback from nascent protostars onto the surrounding turbulent gas clouds that are the embryos of new star formation, and as a result, the feedback itself can influence the gaseous reservoir feeding newly formed protostars which in turn influence the star formation process.
       </p>
     </div>
-    <div class="col-lg-3 px-0">
-      <div class="image-container" style="margin-top: 100px;"> 
-        <img src="img/research/.gif" alt="ORION2 GIF" width="100%">
-      </div>
-    </div>
+    <!-- ORION2 动图文件缺失，补上后在这里加图 -->
+  </div>
   
 </section>
 
-<style>
-  .image-container {
-    display: flex;
-    align-items: center;
-  }
-  </style>
 
 
 
@@ -518,37 +836,24 @@
   </div>
   
   <section class="container my-3" id="pub">
-    <ol reversed>
-      <h5>ATOMS: ALMA three-millimeter observations of massive star-forming regions </h5> 
-      <p>
-        <a href="https://ui.adsabs.harvard.edu/user/libraries/vQkU95BuSq6LI2UD0s7NaQ ">ATOMS-colaboration</a><br>
-         ADS Libraries
-          
-        </li>
-
-        <hr>
-      <h5>ALMSOP: ALMA Survey of Orion Planck Galactic Cold Clumps </h5> 
-      <p>
-        <a href="https://ui.adsabs.harvard.edu/public-libraries/eKQmqMjaSsKk5DrvPEu-Vg"> ALMASOP-collaboration </a><br>
-         ADS Libraries
-        </li>
-        </li>
-        <hr>     
-      <h5>ACES: The ALMA Central Molecular Zone Exploration Survey </h5> 
-      <p>
-        <a href="https://ui.adsabs.harvard.edu/public-libraries/eKQmqMjaSsKk5DrvPEu-Vg"> ACES-collaboration </a><br>
-         ADS Libraries
-        </li>
-        </li>
-        <hr>      
-      <h5>ORION2: A magnetohydrodynamics code for star formation</h5> 
-      <p>
-        <a href="https://ui.adsabs.harvard.edu/public-libraries/eKQmqMjaSsKk5DrvPEu-Vg"> Research with ORION2 </a><br>
-          ADS Libraries
-        </li>
-        </li>
-        <hr>      
-    </ol>
+    <ul class="pub-list">
+      <li>
+        <h5>ATOMS: ALMA three-millimeter observations of massive star-forming regions</h5>
+        <a href="https://ui.adsabs.harvard.edu/user/libraries/vQkU95BuSq6LI2UD0s7NaQ">ATOMS collaboration</a> <span>ADS library</span>
+      </li>
+      <li>
+        <h5>ALMASOP: ALMA Survey of Orion Planck Galactic Cold Clumps</h5>
+        <a href="https://ui.adsabs.harvard.edu/public-libraries/eKQmqMjaSsKk5DrvPEu-Vg">ALMASOP collaboration</a> <span>ADS library</span>
+      </li>
+      <li>
+        <h5>ACES: The ALMA Central Molecular Zone Exploration Survey</h5>
+        <a href="https://ui.adsabs.harvard.edu/public-libraries/eKQmqMjaSsKk5DrvPEu-Vg">ACES collaboration</a> <span>ADS library</span>
+      </li>
+      <li>
+        <h5>ORION2: A magnetohydrodynamics code for star formation</h5>
+        <a href="https://ui.adsabs.harvard.edu/public-libraries/eKQmqMjaSsKk5DrvPEu-Vg">Research with ORION2</a> <span>ADS library</span>
+      </li>
+    </ul>
   </section>
 
  
@@ -569,35 +874,22 @@
     <h4>Postdoctoral Positions </h4>
     <p>
       Shanghai Astronomical Observatory (SHAO) invites applications for a postdoctoral position in the <a
-        href="index.html">Star Formation and Instellar Medium Gruop</a>. 
+        href="index.html">Radio Astrophysics Group</a>. 
     </p>
-    <h4>Graduated Student Positions</h4>
+    <h4>Graduate Student Positions</h4>
     <p>
       If you are interested in pursuing either Master or Ph.D. degree in our group, please feel free to contact <a
-        href="#">Prof. Liu </a> (liutie@shao.ac.cn) for more details. Standard financial support in various forms is available.
+        href="#">Prof. Liu </a> (<a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BlaXR1aWw=">Show email</a>), <a href="#">Prof. Lu </a> (<a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B1bGduaXg=">Show email</a>), and <a href="#">Prof. Li </a> (<a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BpTGduaWhza2Fw">Show email</a>) for more details. Standard financial support in various forms is available.
       Shanghai Astronomical Observatory usually provides strongly subsidized dormitory housing for graduate students.
     </p>
     <p>
-      本课题组有一些很适合硕士和博士阶段的课题。非常欢迎感兴趣的同学申请加入、保研、或报考我们课题组。我们同时也支持一部分大学生到我们课题组做一些短期科创项目，可以随时通过Email联系咨询<a
-        href="mailto:liutie@shao.ac.cn">我们</a>。
+      本课题组有一些很适合硕士和博士阶段的课题。非常欢迎感兴趣的同学申请加入、保研、或报考我们课题组。我们同时也支持一部分大学生到我们课题组做一些短期科创项目，可以随时通过Email联系咨询我们：刘铁老师（<a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BlaXR1aWw=">Show email</a>）、吕行老师（<a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0B1bGduaXg=">Show email</a>）、李北成老师（<a href="#" class="js-contact text-decoration-custom" role="button" data-k="bmMuY2Eub2Foc0BpTGduaWhza2Fw">Show email</a>）。
     
 
   
   </section>
 
-  <!-- Activities -->
-  <div id="activities" class="py-4"></div>
-  <div class="section-transparent">
-    <div class="section-bg" style="background-image: url(img/nebula.jpg)"></div>
-    <div class="container py-4">
-      <h1 class="section-text display-4">Activities</h1>
-    </div>
-  </div>
-
-  
-  </section>
-
-
+  <!-- Activities：暂无内容，先不显示；有内容后从 backup 里恢复该栏目 -->
 
   <!-- footer -->
   <div class="container">
@@ -614,7 +906,7 @@
       <div class="col align-self-start">
         <p class="h5">Helpful Resources</p>
         <ul class="list-unstyled">
-          <li><a href="http://xxx.lanl.gov/list/astro-ph/new">Astrop-ph</a></li>
+          <li><a href="http://xxx.lanl.gov/list/astro-ph/new">Astro-ph</a></li>
           <li><a href="http://antwrp.gsfc.nasa.gov/apod/">Astro Pictures</a></li>
           <li><a href="http://shao.voxcharta.org/">VoxCharta SHAO</a></li>
         </ul>
@@ -629,21 +921,15 @@
   </div>
 
 
-  <div class="container">
-  </div class="row">
-  <div class="col-auto text-center text-muted">2019-2022 © Star Formation and Interstellar Medium Group | All
-    Rights Reserved
-    <br>Last updated: June, 2023 
+  <div class="container text-center text-muted">
+    2019–2026 © Radio Astrophysics Group | All Rights Reserved
+    <br>Last updated: December, 2026
   </div>
-  </div>
-  </div>
-
-
 
   <!-- Optional JavaScript -->
   <!-- jQuery first, then Popper.js, then Bootstrap JS -->
   <script src="js/jquery.min.js"></script>
-  <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 
